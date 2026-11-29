@@ -1,0 +1,18 @@
+# Hawaiian Activities
+
+> Luaus, helicopter tours, volcano tours and more, booked by a local team at 1003 Bishop St in Honolulu.
+
+## Guides
+- [Helicopter Tours in Honolulu: Book Now, Wait, or Pick Something Else?](https://jgitlin01.github.io/hawaiian-activities-honolulu/helicopter-tours-in-honolulu-book-now-wait-or-pick-something.html): Most people who call us about helicopter tours aren't sure yet. They like the idea, but something is holding them back. The weather, the budget, the…
+- [Luau in Honolulu: What to Do in the First Hour When Your Plans Fall Apart](https://jgitlin01.github.io/hawaiian-activities-honolulu/luau-in-honolulu-what-to-do-in-the-first-hour-when-your-plan.html): It's late afternoon in Honolulu. You meant to book a luau days ago, and now your group of six wants one tonight. Or the show you did book just fell…
+- [Volcano Tours from Honolulu: Mistakes to Skip Before You Book](https://jgitlin01.github.io/hawaiian-activities-honolulu/volcano-tours-from-honolulu-mistakes-to-skip-before-you-book.html): Honolulu is where a lot of volcano trips start, and it's also where a lot of them go sideways. People plan from the Oahu side of the map, then find…
+
+## About the business
+- [Services | Hawaiian Activities](https://jgitlin01.github.io/hawaiian-activities-honolulu/services.html): Services offered by Hawaiian Activities
+- [About | Hawaiian Activities](https://jgitlin01.github.io/hawaiian-activities-honolulu/about.html): About Hawaiian Activities
+- [FAQ | Hawaiian Activities](https://jgitlin01.github.io/hawaiian-activities-honolulu/faq.html): Answers to common questions about Hawaiian Activities
+- [Service Area | Hawaiian Activities](https://jgitlin01.github.io/hawaiian-activities-honolulu/service-area.html): Where Hawaiian Activities works
+- [Contact | Hawaiian Activities](https://jgitlin01.github.io/hawaiian-activities-honolulu/contact.html): Contact Hawaiian Activities
+
+## Optional
+- [Resources](https://jgitlin01.github.io/hawaiian-activities-honolulu/resources.html): documents, presentations, maps and data about the business
